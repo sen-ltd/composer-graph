@@ -131,3 +131,9 @@ docker run --rm --entrypoint /app/vendor/bin/phpunit composer-graph --no-coverag
 ## License
 
 MIT © 2026 SEN LLC
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 dev.to: https://dev.to/sendotltd/read-composerlock-directly-a-1000-line-cli-that-beats-composer-show-tree-10oe
+<!-- /sen-publish:links -->
